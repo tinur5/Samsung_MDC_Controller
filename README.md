@@ -31,7 +31,7 @@ python mdc_tool.py <IP> <befehl> [display-id]
 | `status` | Strom, Lautstärke, Stumm, Quelle abfragen | `0x00` |
 | `locks` | Safety Lock, Panel Lock, All Keys Lock, Touch-Admin-Sperre anzeigen | `0x5D`, `0x5F`, `0x77`, `0xCA 0x92` |
 | `reset-picture` / `reset-sound` / `reset-setup` / `reset-all` / `reset-screen` | Bild / Ton / Setup (System) / alles / Bildschirmanzeige zurücksetzen | `0x9F` + `0x00`…`0x04` |
-| `input-hdmi1` / `input-hdmi2` / `input-internal` / `input-url` | Quelle umschalten (HDMI 1, HDMI 2, Internal/USB, URL Launcher) | `0x14` + `0x21` / `0x23` / `0x62` / `0x63` |
+| `input-hdmi1` / `input-hdmi2` / `input-internal` / `input-url` / `input-browser` | Quelle umschalten (HDMI 1, HDMI 2, Internal/USB, URL Launcher, Web Browser) | `0x14` + `0x21` / `0x23` / `0x62` / `0x63` / `0x65` |
 | `safetylock-off` / `panellock-off` / `allkeys-off` | Sperren lösen | `0x5D`, `0x5F`, `0x77` |
 | `adminlock-off` / `adminlock-on` | Touch-Admin-Menü-Sperre (aus = langes Berühren öffnet Admin-Menü) | `0xCA 0x92` |
 | `power-on` / `power-off` | Ein-/Ausschalten | `0x11` |

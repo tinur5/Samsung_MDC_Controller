@@ -41,6 +41,7 @@ COMMANDS = {
     "input-hdmi2":   (0x14, [0x23], "Quelle: HDMI2"),
     "input-internal": (0x14, [0x62], "Quelle: Internal/USB"),
     "input-url":     (0x14, [0x63], "Quelle: URL Launcher"),
+    "input-browser": (0x14, [0x65], "Quelle: Web Browser"),
     "safetylock-off": (0x5D, [0x00], "Safety Lock AUS"),
     "panellock-off":  (0x5F, [0x00], "Tastensperre (Panel Lock) AUS"),
     "allkeys-off":    (0x77, [0x00], "All Keys Lock AUS"),
@@ -141,7 +142,7 @@ h3{margin:22px 0 6px}</style>
 <small>Danach: Bildschirm lange berühren → Admin-Menü.</small>
 <h3>Quelle umschalten (vor dem Reset probieren)</h3>
 <button onclick="go('input-hdmi1')">HDMI 1</button><button onclick="go('input-hdmi2')">HDMI 2</button>
-<button onclick="go('input-internal')">Internal/USB</button><button onclick="go('input-url')">URL Launcher</button>
+<button onclick="go('input-internal')">Internal/USB</button><button onclick="go('input-url')">URL Launcher</button><button onclick="go('input-browser')">Web Browser</button>
 <h3>Sperren (falls Reset abgelehnt wird)</h3>
 <button onclick="go('locks')">Sperren anzeigen</button>
 <button onclick="go('safetylock-off')">Safety Lock aus</button>

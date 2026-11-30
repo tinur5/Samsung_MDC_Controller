@@ -25,7 +25,7 @@ Antwort: `AA FF <ID> <Länge> <'A'=0x41 | 'N'=0x4E> <Befehl> <Wert…> <Prüfsum
 |---|---|---|
 | `0x00` | Status (Get) | – ; Antwort: Power, Lautstärke, Stumm, Quelle, Aspect, … |
 | `0x11` | Power | `00` aus, `01` an, `02` Neustart |
-| `0x14` | Quelle | z. B. `21` HDMI1, `23` HDMI2, `62` Internal/USB, `63` URL Launcher |
+| `0x14` | Quelle | z. B. `21` HDMI1, `23` HDMI2, `62` Internal/USB, `63` URL Launcher, `65` Web Browser |
 | `0x5D` | Safety Lock | `00` aus, `01` an |
 | `0x5F` | Panel Lock (Tastensperre) | `00` aus, `01` an |
 | `0x77` | All Keys Lock | `00` aus, `01` an |
