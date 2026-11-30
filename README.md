@@ -44,12 +44,15 @@ python mdc_tool.py 192.168.1.50 reset-all
 ```
 
 ## Wenn der Reset abgelehnt wird (NAK)
-Das Display antwortet dann z. B. `Vom Display abgelehnt (NAK), Fehlercode 0x1`. Laut Samsung-Protokoll sind Fehlercodes modellabhängig. Mögliche Schritte (nicht allgemein bestätigt, bitte ausprobieren):
-1. Mit **„Sperren anzeigen“** prüfen, ob eine Sperre aktiv ist, und sie lösen.
-2. **Quelle umschalten** (z. B. HDMI 1) und den Reset erneut senden. Danach ggf. die Quelle wieder auf URL Launcher / Internal zurückstellen.
-3. Anderen Reset-Typ versuchen (`reset-all`, `reset-screen`, `reset-sound`).
-4. Display neu starten und etwa eine Minute warten.
-5. Touch-Admin-Menü: Sperre mit `adminlock-off` lösen, dann am Display den Bildschirm 3–5 Sekunden berühren und halten (funktioniert nur, wenn der Touch am Display aktiv ist).
+Das Display antwortet dann z. B. `Vom Display abgelehnt (NAK), Fehlercode 0x1`. Laut Samsung-Protokoll sind Fehlercodes modellabhängig.
+
+**Bestätigte Lösung (QB13R-T):** Zuerst die **Quelle auf HDMI umschalten** (`input-hdmi1`, in der Bedienseite „HDMI 1“) und **danach** den Reset senden (`reset-all`). Vorher wurde der Reset mit NAK `0x1` abgelehnt, solange das Display auf einer internen Quelle (z. B. URL Launcher) stand. Danach die Quelle bei Bedarf wieder zurückstellen (`input-url` bzw. `input-internal`).
+
+Weitere Schritte, falls das nicht reicht (nicht allgemein bestätigt):
+1. Mit **„Sperren anzeigen“** (`locks`) prüfen, ob eine Sperre aktiv ist, und sie lösen.
+2. Anderen Reset-Typ versuchen (`reset-all`, `reset-screen`, `reset-sound`).
+3. Display neu starten und etwa eine Minute warten.
+4. Touch-Admin-Menü: Sperre mit `adminlock-off` lösen, dann am Display den Bildschirm 3–5 Sekunden berühren und halten (funktioniert nur, wenn der Touch am Display aktiv ist).
 
 ## Hinweise
 - Ein ausgeschaltetes Display ist über MDC nicht immer erreichbar. Laut Protokoll ist zum Einschalten teils Wake-on-LAN nötig.
